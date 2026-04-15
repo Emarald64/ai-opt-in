@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://h26d63733cy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bndsu"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4ebxx"]
+bg_color = Color(0.18717611, 0.18717617, 0.18717602, 1)
+border_width_left = 16
+border_width_top = 16
+border_width_right = 16
+border_width_bottom = 16
+border_color = Color(0.1882353, 0.1882353, 0.1882353, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="Theme" id="Theme_bndsu"]
+Button/font_sizes/font_size = 32
+Button/styles/normal = SubResource("StyleBoxFlat_bndsu")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_4ebxx")
+PopupPanel/styles/panel = SubResource("StyleBoxFlat_4ebxx")
+
+[sub_resource type="LabelSettings" id="LabelSettings_cpc1a"]
+font_size = 40
+font_color = Color(0, 0.41960785, 1, 1)
+outline_size = 8
+outline_color = Color(0.37, 0.63250005, 1, 1)
+
+[node name="PopupPanel" type="PopupPanel" unique_id=1694257145]
+oversampling_override = 1.0
+initial_position = 1
+size = Vector2i(369, 179)
+visible = true
+theme = SubResource("Theme_bndsu")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=217095148]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 353.0
+offset_bottom = 163.0
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1472388833]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "✦"
+label_settings = SubResource("LabelSettings_cpc1a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=891087363]
+layout_mode = 2
+text = "Would you like to use our new AI features?"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=764159394]
+layout_mode = 2
+
+[node name="Yes" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=1310291789]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Yes"
+
+[node name="No" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=506251089]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "No"
